@@ -4,6 +4,7 @@
 *.tfstate.*
 .terraform.lock.hcl
 terraform-key.pem
+*.pem
 
 # Variables
 *.tfvars
